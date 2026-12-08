@@ -1,0 +1,32 @@
+{
+  "name": "awais-khan-portfolio",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "test:e2e": "cross-env PLAYWRIGHT_BROWSERS_PATH=0 playwright test"
+  },
+  "dependencies": {
+    "@gsap/react": "2.1.2",
+    "gsap": "3.15.1",
+    "lenis": "1.3.30",
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^22.0.0",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "cross-env": "^10.1.0",
+    "eslint": "^9.39.2",
+    "eslint-config-next": "16.5.1",
+    "sharp": "^0.35.6",
+    "typescript": "^5.9.3"
+  }
+}
